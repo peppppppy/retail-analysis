@@ -1,0 +1,11 @@
+{
+  "input_file": "data/raw/online_retail.csv",
+  "output_dir": "output",
+  "date_format": "%m/%d/%Y %H:%M",
+  "filter": {
+    "start_date": "2010-12-01",
+    "end_date": "2011-12-31",
+    "min_transaction_count": 50,
+    "top_n": 10
+  }
+}
